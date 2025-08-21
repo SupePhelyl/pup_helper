@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Dni</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Kalkulator Dni</h1>
+  <div style="display: flex; justify-content: center; gap: 40px;">
+  	<label for="data" style="display: block; text-align: center;">
+      <span>Wybierz datę</span>
+      <span>początkową</span>
+    </label>
+    <label for="data" style="display: block; text-align: center;">
+      <span>Wybierz datę</span>
+      <span>końcową</span>
+    </label>
+  </div>
+  <div>
+  	<input type="date" id="data" name="data"
+       min="2024-01-01" max="2025-09-29" style="margin-right: 20px; margin-bottom: 10px">
+    <input type="date" id="data2" name="data"
+       min="2024-01-02" max="2025-12-30">
+  </div>
+  <button id="submit">Oblicz</button>
+  <label id="robocze"></label>
+  <label id="dni"></label>
+</body>
+</html>
